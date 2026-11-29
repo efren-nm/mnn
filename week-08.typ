@@ -19,8 +19,8 @@
     pdf: "/assets/papers/d4nr04572f.pdf",
     pages: 10,
     // The student's figure-summary PDF goes after “Journal club handouts”.
-    // student-handout: "/assets/handouts/Electric transport in metals - Handout5.pdf",
-    // handout-pages: 1,
+    student-handout: "/assets/handouts/handout (super)paramagnetism.pdf",
+    handout-pages: 1,
   ),
   activity(
     time: "15.35–16.30",
