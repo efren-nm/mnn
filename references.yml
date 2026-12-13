@@ -891,3 +891,67 @@ garrido2025:
     volume: 17
     issue: 11
     publisher: Royal Society of Chemistry
+
+choi2023schottky:
+  type: article
+  title: "Schottky barrier height engineering on {MoS₂} field-effect transistors using a polymer surface modifier on a contact electrode"
+  author:
+    - Choi, Dongwon
+    - Jeon, Jeehoon
+    - Park, Tae-Eon
+    - Ju, Byeong-Kwon
+    - Lee, Ki-Young
+  date: 2023-05-31
+  serial-number:
+    doi: "10.1186/s11671-023-03855-z"
+    serial: "80"
+  parent:
+    type: periodical
+    title: Discover Nano
+    volume: 18
+  url: https://doi.org/10.1186/s11671-023-03855-z
+
+wang2026junction:
+  type: article
+  title: "Junction Physics and Architectural Paradigms in Optoelectronic Semiconductor Fibers"
+  author:
+    - Wang, Hailiang
+    - Ouyang, Wenshu
+    - Xiao, Yuhang
+    - Yan, Wei
+    - Zhu, Meifang
+  date: 2026-06-09
+  serial-number:
+    doi: "10.1002/advs.76017"
+    serial: "e76017"
+  parent:
+    type: periodical
+    title: Advanced Science
+    volume: 13
+    issue: 38
+  url: https://doi.org/10.1002/advs.76017
+
+gianinh2024photoelectric:
+  type: article
+  title: "Giant photoelectric energy conversion via a {3C-SiC} Nano-Thin film double heterojunction"
+  author:
+    - Gia Ninh, Dinh
+    - Tam Hoang, Minh
+    - Wang, Tony
+    - Nguyen, Tuan-Hung
+    - Nguyen, Tuan-Khoa
+    - Streed, Erik
+    - Wang, Hongxia
+    - Zhu, Yong
+    - Nguyen, Nam-Trung
+    - Dau, Van
+    - Viet Dao, Dzung
+  date: 2024-07-06
+  serial-number:
+    doi: "10.1016/j.cej.2024.153774"
+    serial: "153774"
+  parent:
+    type: periodical
+    title: Chemical Engineering Journal
+    volume: 496
+  url: https://doi.org/10.1016/j.cej.2024.153774
